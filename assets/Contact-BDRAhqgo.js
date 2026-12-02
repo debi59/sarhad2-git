@@ -1,0 +1,1 @@
+import{o as e,v as t}from"./index-CYACJan8.js";var n=t();function r(){return(0,n.jsx)(`div`,{className:`pt-20`,children:(0,n.jsx)(e,{})})}export{r as default};

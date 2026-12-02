@@ -1,0 +1,1 @@
+import{t as e}from"./PageHeader-BTyGrfuE.js";import{a as t,i as n,v as r}from"./index-CYACJan8.js";var i=r();function a(){return(0,i.jsxs)(i.Fragment,{children:[(0,i.jsx)(e,{eyebrow:`Music`,title:`Explore Our Sound.`,intro:`Every release, with links to your favourite streaming platform.`}),(0,i.jsx)(t,{withHeading:!1}),(0,i.jsx)(n,{})]})}export{a as default};

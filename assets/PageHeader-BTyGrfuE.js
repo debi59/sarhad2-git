@@ -1,0 +1,1 @@
+import{c as e,v as t}from"./index-CYACJan8.js";var n=t();function r({eyebrow:t,title:r,intro:i}){return(0,n.jsx)(`header`,{className:`container-x pb-4 pt-36 sm:pt-44`,children:(0,n.jsx)(e,{eyebrow:t,title:r,intro:i})})}export{r as t};

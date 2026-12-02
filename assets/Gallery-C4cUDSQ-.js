@@ -1,0 +1,1 @@
+import{t as e}from"./PageHeader-BTyGrfuE.js";import{r as t,v as n}from"./index-CYACJan8.js";var r=n();function i(){return(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(e,{eyebrow:`Gallery`,title:`Moments Through Music.`,intro:`Live shows, rehearsals, studio sessions and behind-the-scenes.`}),(0,r.jsx)(t,{withHeading:!1})]})}export{i as default};
